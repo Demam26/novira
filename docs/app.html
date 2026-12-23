@@ -6,6 +6,8 @@
 <title>NOVIRA — منصة القراءة والكتابة</title>
 <meta name="description" content="NOVIRA من تطوير Demam: اقرأ واكتب وانشر ودردش من المتصفح، بنفس حسابك ومكتبتك في تطبيق أندرويد.">
 <meta name="theme-color" content="#0d0d10">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://xuyubvgjeujugtujjnel.supabase.co https://raw.githubusercontent.com https://github.com https://*.githubusercontent.com https://ar.wikisource.org blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <script>
 /*!
 
@@ -984,7 +986,7 @@ function renderAccount(){
   $('accStore').onclick=()=>showScreen('store');
   $('accControl').onclick=()=>showScreen('control');
   $('accExplore').onclick=()=>showScreen('explore');
-  $('accInstagram').onclick=()=>{const u='https://instagram.com/demamaljoud';if(window.Android&&Android.openUrl)Android.openUrl(u);else window.open(u,'_blank')};
+  $('accInstagram').onclick=()=>{const u='https://instagram.com/demamaljoud';if(window.Android&&Android.openUrl)Android.openUrl(u);else window.open(u,'_blank','noopener')};
   renderReadingOrg($('orgBox'));
 }
 /* ---------- NOVIRA v22: novel encyclopedia, reader diary, knowledge network,
@@ -3126,7 +3128,7 @@ function openDictionary(raw){
     <p class="muted small" style="text-align:center;margin-top:10px">انحفظت الكلمة في قائمتك. اضغط مطولاً على أي كلمة أثناء القراءة لمعناها.</p>`);
   $('dictOnline').onclick=()=>{
     if(window.Android&&Android.openUrl)Android.openUrl(online);
-    else window.open(online,'_blank');
+    else window.open(online,'_blank','noopener');
   };
   $('dictSaved').onclick=()=>openTools('dict');
   $('dictPron').onclick=()=>pronounceWord(r.input);
