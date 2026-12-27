@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v59\/novira-reader-v59.apk",
-  "apkSha256": "c1bd649964ba5c8851d76f12ce6e03d24af987c639d8cb085845da5ecc67b8d2",
-  "notes": "إصدار 2.0: قارئ الرواية الأول نفسه لكل الكتب — إطار وخط أميري وتقليب ورقة وأدوات وفهرس",
-  "versionCode": 59,
-  "versionName": "2.0",
-  "signature": "MEUCIQCF59FsSIWvN8qnJhalHQJjqwoo5CbOxTf2rX26R1\/6mwIgYIJ6ItLEIDfVGdBpISUfMwmPzlvBbXzyTXv9yECCDSg="
+  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v60\/novira-reader-v60.apk",
+  "apkSha256": "cd416b221c6695eaa4eab77287f7cd5c38ac1de3dd3d6c4ce813ca0b84bb63b7",
+  "notes": "إصدار 2.1: القارئ الأول تماماً — فتح فوري بلا شاشة سودا، تقليب ورقة من الزاوية، غلاف أمامي وخلفي كامل، فهرس وأدوات وتكبير",
+  "versionCode": 60,
+  "versionName": "2.1",
+  "signature": "MEUCIEADnQKQI0BapLfZsOVEMtliL016ojqdKYjYZQyOAnkYAiEAlxyNaIEz\/nWhPQ8Hj1V+jXA8UoCLqa1QLarcJiRAOn4="
 }
