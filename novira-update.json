@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v57\/novira-reader-v57.apk",
-  "apkSha256": "e14dbd8971120e8bdfbd898be3ac84663b645b85efb1c253ed3e241f9ef5bc17",
-  "notes": "إصدار 1.8: القارئ الجميل رجع مطوّراً — إطار مزخرف وتقليب ورقة، بلا قص وبلا تعليق وبلا صفحات فاضية، والأدوات والفهرس فوق الصفحة",
-  "versionCode": 57,
-  "versionName": "1.8",
-  "signature": "MEQCIAJvacE7b5fqEPCvUS+W9YoIC541OUWF6NCaoq2C7GxsAiAh1UZhJvM19CCepv94k2545TPBH9U6pS4GyOGke379rA=="
+  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v58\/novira-reader-v58.apk",
+  "apkSha256": "99a2af240bbef695270ba3dd391563b4553bcad4edc77c737c97fd33672a1efa",
+  "notes": "إصدار 1.9: رواية مدينة الأربع دقائق بالوجه دائماً وبتفتح — إصلاح إخفاء الرواية من الأقسام والبحث",
+  "versionCode": 58,
+  "versionName": "1.9",
+  "signature": "MEYCIQCSB0OP1tKRIsLo9iqVrMll54wpvJYxbl21s\/StSzvxWwIhAP8VO4Zft9FBzMDFmxXhnex1VViYqw7w+39Rq2GMerod"
 }
