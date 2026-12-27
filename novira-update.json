@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v62\/novira-reader-v62.apk",
-  "apkSha256": "31eeac95bf2d08b04a410f1b31ac45d91335fcba79d78c7f2c7af44027312d3e",
-  "notes": "إصدار 2.3: حروف عربية متصلة بتشكيلها في الفصول والفهرس، وتقليب ورقة 3D من الزاوية أسرع وأسلس",
-  "versionCode": 62,
-  "versionName": "2.3",
-  "signature": "MEQCIFnw0tlIQLpudhE0DwgeZQptkj7yB\/fgPMpO2\/237nb6AiAaaxLzQGddC03sxW+pWdFDmi8H16NxJlPh901q8NyymA=="
+  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v65\/novira-reader-v65.apk",
+  "apkSha256": "b7d083095ec0041ed0c3c9088ba8ddf5b7ab641caa89a9661e96382ffca3aa64",
+  "notes": "إصدار 2.6: لوحة أدوات أصغر ما بتاخد الشاشة، وكل الأدوات موجودة",
+  "versionCode": 65,
+  "versionName": "2.6",
+  "signature": "MEUCIQD2wffHSO85aYAzblzsYq5cxMi0WWIny3yv0k39z\/A9fAIgcITsKyfy2Poz04qkeA6VHo0U01HA7Glj0rmZW9tJ7Kw="
 }
