@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v61\/novira-reader-v61.apk",
-  "apkSha256": "6e0e5fc5f7633b9fd78527956599f20b56bbcae80151cb1ce580a883112306f2",
-  "notes": "إصدار 2.2: إصلاح الزوم العالق والشاشة السودا وانزياح الرئيسية — الصفحة والرئيسية يرجعان داخل الشاشة عند الفتح وكل تغيير صفحة والرجوع",
-  "versionCode": 61,
-  "versionName": "2.2",
-  "signature": "MEUCIFOOu3N7G7YyOGla\/RosYzAZyOpW3pKDtuPmlZUPG14BAiEArcLJpW+atfIht3ypqs5wUpZ+glq8MtPI4lhaDvgK7TI="
+  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v62\/novira-reader-v62.apk",
+  "apkSha256": "31eeac95bf2d08b04a410f1b31ac45d91335fcba79d78c7f2c7af44027312d3e",
+  "notes": "إصدار 2.3: حروف عربية متصلة بتشكيلها في الفصول والفهرس، وتقليب ورقة 3D من الزاوية أسرع وأسلس",
+  "versionCode": 62,
+  "versionName": "2.3",
+  "signature": "MEQCIFnw0tlIQLpudhE0DwgeZQptkj7yB\/fgPMpO2\/237nb6AiAaaxLzQGddC03sxW+pWdFDmi8H16NxJlPh901q8NyymA=="
 }
