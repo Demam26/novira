@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/Demam26/novira/releases/download/v51/novira-reader-v51.apk",
-  "apkSha256": "31558e395c3dd00082ca0443ee4099a36a7b20caacddfe365ae22657c902d12e",
-  "notes": "إصلاح فحص التحديثات: توقيع المانيفست صار ينقبل بصيغتيه",
-  "versionCode": 51,
-  "versionName": "1.2",
-  "signature": "MEUCIFNV6W8fppFftCpG5RiBaUL5+sB0bqqERJwWvRpCltm2AiEA8RkNlR4DzXyY3XC99wJrMbUdWszcrfcGjDayQV+ixqM="
+  "apkUrl": "https://github.com/Demam26/novira/releases/download/v52/novira-reader-v52.apk",
+  "apkSha256": "2f94ebe5549d11169e06e24ea3871a55aa449bd5d7b08c7f911269a233974da2",
+  "notes": "إصلاح قارئ الروايات: النص كامل جوا الإطار بلا قص",
+  "versionCode": 52,
+  "versionName": "1.3",
+  "signature": "MEUCIQDjDSac7qD54Fd0gTlWQxjzycURbp99nNzTNSJJj367kgIgXZDP1nOFpwcB6y/ExPMNP9BcxlPpGurnzNj8b1glA/Q="
 }
