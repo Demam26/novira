@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v54\/novira-reader-v54.apk",
-  "apkSha256": "0666ae7c8a916b8d4eb4085c25db339950cc4840268b2e58f97ed115a63c6f34",
-  "notes": "إصدار 1.5: إصلاح جذري لقارئ الرواية والتقليب",
-  "versionCode": 54,
-  "versionName": "1.5",
-  "signature": "MEQCIHlRLvy7nJuJwafleeQBfTAsbkTfvmaDr0RT5FBYWSS5AiAojpdCUmHyQ0r4D3+jUVvN+1Hf\/nLRAKjY++uH3TGNBQ=="
+  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v55\/novira-reader-v55.apk",
+  "apkSha256": "35af72fdad20e1ddeba75e939b4ef0c56be8242e4a93f4db2a1642078df256c5",
+  "notes": "إصدار 1.6: زوم قرص حقيقي، إصلاح تقليب PDF والصفحات الفارغة والقصّ، رئيسية بلا تكرار، ويكي مصدر كامل، تقييمات وتعليقات الزائر",
+  "versionCode": 55,
+  "versionName": "1.6",
+  "signature": "MEYCIQCb9sDGZP+xfyPG+T+AMO4\/JTv7AZvzndmBSM\/yXs8R3gIhAL0AogXiCT5cqoTnezra241M0KabvrLGtTqHREazTcgt"
 }
