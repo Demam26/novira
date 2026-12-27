@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v67\/novira-reader-v67.apk",
-  "apkSha256": "973d76cb6280a1aab92994400ceca52ae8efcbec2acc5bbfbcbfbcc1e3490cad",
-  "notes": "إصدار 2.8: المتجر بالشريط التحتاني، سلاسل مرتّبة، رعب أكثر، 20 بكل تصنيف، أغلفة أحلى مع تقييم وحفظ",
-  "versionCode": 67,
-  "versionName": "2.8",
-  "signature": "MEYCIQC\/9vBBATVFdnno\/fBwBBYAdfo5nQ1sNIyuRJeYBmdZswIhAKJ9pIO3UTCPCMr3\/1cdILxmLxnZs18uJutGbNVWtSpE"
+  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v68\/novira-reader-v68.apk",
+  "apkSha256": "3e12d6aa2cda647a0ae1ac8a22c8a4d1c32adbd6d50bc850e4885129bfb9ff73",
+  "notes": "إصدار 2.9: آخر سطر كامل، تأثيرات وموسيقى هادية، قوائم ثابتة وتقليب أنعم",
+  "versionCode": 68,
+  "versionName": "2.9",
+  "signature": "MEQCIHjeSQ6myAlRllLuYtFZ3LpFvysF+G6cv2dIiE37CkTHAiBryDDrbqTEP51hT30vtBHmjdh1m8vJvHjpfNF+SZ6goQ=="
 }
