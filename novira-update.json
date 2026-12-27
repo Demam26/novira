@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v58\/novira-reader-v58.apk",
-  "apkSha256": "99a2af240bbef695270ba3dd391563b4553bcad4edc77c737c97fd33672a1efa",
-  "notes": "إصدار 1.9: رواية مدينة الأربع دقائق بالوجه دائماً وبتفتح — إصلاح إخفاء الرواية من الأقسام والبحث",
-  "versionCode": 58,
-  "versionName": "1.9",
-  "signature": "MEYCIQCSB0OP1tKRIsLo9iqVrMll54wpvJYxbl21s\/StSzvxWwIhAP8VO4Zft9FBzMDFmxXhnex1VViYqw7w+39Rq2GMerod"
+  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v59\/novira-reader-v59.apk",
+  "apkSha256": "c1bd649964ba5c8851d76f12ce6e03d24af987c639d8cb085845da5ecc67b8d2",
+  "notes": "إصدار 2.0: قارئ الرواية الأول نفسه لكل الكتب — إطار وخط أميري وتقليب ورقة وأدوات وفهرس",
+  "versionCode": 59,
+  "versionName": "2.0",
+  "signature": "MEUCIQCF59FsSIWvN8qnJhalHQJjqwoo5CbOxTf2rX26R1\/6mwIgYIJ6ItLEIDfVGdBpISUfMwmPzlvBbXzyTXv9yECCDSg="
 }
