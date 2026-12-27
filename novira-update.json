@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v53\/novira-reader-v53.apk",
-  "apkSha256": "c91e6f2cf3cd835e0779f9d9e55bc312b4e1d314997ef389acbbea09418901d3",
-  "notes": "إصدار 1.4: متجر 200 عنوان، غلاف الرواية الأصلي، إصلاحات أمان وقارئ وأداء",
-  "versionCode": 53,
-  "versionName": "1.4",
-  "signature": "MEQCIFfPT1zXIU35mkARBKEYvy\/D6O3drPpX4py\/ONh\/xfMwAiBT38hFtSZ1ppwcbT6aUGG9RJUroXWlX58LmOJ13MY0PA=="
+  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v54\/novira-reader-v54.apk",
+  "apkSha256": "0666ae7c8a916b8d4eb4085c25db339950cc4840268b2e58f97ed115a63c6f34",
+  "notes": "إصدار 1.5: إصلاح جذري لقارئ الرواية والتقليب",
+  "versionCode": 54,
+  "versionName": "1.5",
+  "signature": "MEQCIHlRLvy7nJuJwafleeQBfTAsbkTfvmaDr0RT5FBYWSS5AiAojpdCUmHyQ0r4D3+jUVvN+1Hf\/nLRAKjY++uH3TGNBQ=="
 }
