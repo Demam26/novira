@@ -163,7 +163,7 @@ body.theme-sepia #curlFlap{background:#e9dcbc}
 .coverPage{position:absolute;inset:0;background:#000}
 .coverPage img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
 .coverPage .coverAuth{position:absolute;left:0;right:0;padding:0 48px;top:76.2%;transform:translateY(-100%);text-align:center;font-weight:800;font-size:5.4vw;background:linear-gradient(180deg,#fff,#9a9a9a);-webkit-background-clip:text;background-clip:text;color:transparent}
-.epiPage{position:absolute;inset:0;background:#050506;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:76px 30px;color:#fff;box-shadow:inset 0 0 0 1px rgba(201,164,92,.45)}
+.epiPage{position:absolute;inset:0;background:#050506;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 30px;color:#fff;box-shadow:inset 0 0 0 1px rgba(201,164,92,.45)}
 .epiPage .epiStar{color:#e8e8ec;font-size:20px;line-height:1;margin-bottom:30px;text-shadow:0 0 14px rgba(255,255,255,.35)}
 .epiPage .epiTitle{color:#e8e8ec;font-size:1.05em;font-weight:800;letter-spacing:1px;margin-bottom:30px}
 .epiPage p{margin:0 0 1.1em;line-height:2.3;text-align:center;font-size:1.3em;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.8)}
@@ -452,6 +452,26 @@ button.gold{font-weight:900;box-shadow:0 8px 22px rgba(201,164,92,.32)}
 .abBtns{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:9px}
 .abBtns button{min-height:48px;padding:13px 8px;width:100%}
 .abBtns .abDl{grid-column:1/-1}
+
+/* ---------- 1.7: old novel-reader layout, clean and stable ---------- */
+#reader{background:#050505}
+#topBar,#botBar{position:relative;left:auto;right:auto;flex:0 0 auto;background:rgba(5,5,5,.97);z-index:40}
+#topBar{min-height:56px}#botBar{min-height:64px}
+.hiddenBars #topBar,.hiddenBars #botBar{transform:none;opacity:1;pointer-events:auto}
+#stage{flex:1;margin:0 8px;border-radius:6px;background:#050505}
+.pageLayer{padding:28px 26px;background:#0a0a0a;box-shadow:0 10px 34px rgba(0,0,0,.85);border-radius:6px}
+body.theme-light .pageLayer{background:#fbf7ec}
+body.theme-sepia .pageLayer{background:#f1e6cb}
+.pageFrame,#curlShade,#curlFlap{display:none!important}
+.coverPage{position:absolute;inset:0;background:#000;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.coverPage img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;object-position:center;display:block}
+.backPage{display:flex;align-items:center;justify-content:center;background:#000}
+.backPage img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+#lockBtn,#toolsBtn{position:static;width:auto;height:auto;border-radius:11px;padding:7px 10px;font-size:13.5px;box-shadow:none;touch-action:manipulation}
+#pageText{height:100%}
+.tocList{max-height:62vh;overflow-y:auto}
+.tocList .listItem{padding:14px 10px;border-bottom:1px solid rgba(201,164,92,.18)}
+.tocList .listItem.on{background:rgba(201,164,92,.16);color:var(--gold2);font-weight:900}
 </style>
 </head>
 <body>
@@ -506,8 +526,6 @@ button.gold{font-weight:900;box-shadow:0 8px 22px rgba(201,164,92,.32)}
     <div id="stickyLayer"></div>
     <button id="ambChip"></button>
     <button id="penChip">🖊️ القلم شغال — اضغط للإيقاف</button>
-    <button id="lockBtn" aria-label="قفل الصفحة">🔓</button>
-    <button id="toolsBtn" aria-label="أدوات القارئ">✏️ أدوات</button>
   </div>
   <aside id="splitNotes"><div class="row"><b class="grow">🗒️ ملاحظات بجانب القراءة</b><button id="splitClose">✕</button></div>
     <textarea id="splitText" placeholder="اكتب ملاحظاتك هنا وانت تقرأ… تُحفظ لكل كتاب"></textarea>
@@ -517,6 +535,8 @@ button.gold{font-weight:900;box-shadow:0 8px 22px rgba(201,164,92,.32)}
     <div class="ttl" id="readerTitle"></div>
     <button id="tocBtn" aria-label="فهرس الفصول">☰ الفهرس</button>
     <button id="searchBtn" aria-label="بحث داخل الكتاب">🔍</button>
+    <button id="toolsBtn" aria-label="أدوات القارئ">✏️ أدوات</button>
+    <button id="lockBtn" aria-label="قفل الصفحة">🔓</button>
   </div>
   <div id="botBar">
     <button id="prevBtn">السابق ›</button>
@@ -628,7 +648,7 @@ function download(name,blob){
 }
 window.Android={
   isWeb:true,
-  getVersionCode:function(){return 55},
+  getVersionCode:function(){return 56},
   pickBook:function(){pick('',false,function(fs){
     if(!fs.length)return; var f=fs[0],path='web/'+Date.now()+'-'+f.name; picked.set(path,f);
     if(window.onPickedFile)window.onPickedFile(JSON.stringify({name:f.name,path:path,size:f.size}));});},
@@ -1374,7 +1394,7 @@ function renderAccount(){
         <button class="menuItem" id="accInstagram" style="margin-top:12px"><span class="mi">📷</span><span class="grow" style="text-align:right">لأي مشكلة رجاءً التواصل هنا — حساب المطوّر<br><b dir="ltr" style="color:var(--gold,#d4af37)">@demamaljoud</b></span><span class="muted small">إنستغرام ↗</span></button>
       </div>
     </details>
-    <p class="muted small" style="text-align:center;margin-top:18px">NOVIRA • اقرأ • تخيّل • أبدع<br><b style="color:var(--gold,#d4af37);font-size:16px">من تطوير Demam</b><br>الإصدار 1.6</p>`;
+    <p class="muted small" style="text-align:center;margin-top:18px">NOVIRA • اقرأ • تخيّل • أبدع<br><b style="color:var(--gold,#d4af37);font-size:16px">من تطوير Demam</b><br>الإصدار 1.7</p>`;
   const st=statsSummary();
   $('statsBox').innerHTML=`
     <div class="row">
@@ -4501,7 +4521,7 @@ function pageInsets(e){ /* normal margins; no giant ornate frame eating the page
   const w=$('pageWrap'),W=(w&&w.clientWidth)||innerWidth,H=(w&&w.clientHeight)||innerHeight;
   const clamp=(v,a,b)=>Math.round(Math.max(a,Math.min(b,v)));
   const extra=clamp(((e.margin==null?30:e.margin)-30)*0.45,-6,8);
-  return {top:76,bottom:76,side:clamp(W*0.065,22,34)+extra};
+  return {top:28,bottom:28,side:clamp(W*0.065,22,34)+extra};
 }
 function paginate(){
   const e=eff(),fs=e.fontSize,lh=e.lineHeight,ins=pageInsets(e),wrap=$('pageWrap');
@@ -4512,7 +4532,7 @@ function paginate(){
   const measure=(text,mb)=>{meas.innerHTML='<p style="margin:0 0 '+(mb?'.7em':'0')+';line-height:'+lh+';overflow-wrap:anywhere">'+esc(text)+'</p>';return meas.offsetHeight};
   /* epigraph pages render bigger (1.3em / 2.3 / 15vw padding): measure so */
   const epiW=Math.max(180,wrap.clientWidth-60);
-  const epiH=Math.max(260,wrap.clientHeight-152);
+  const epiH=Math.max(260,wrap.clientHeight-56);
   const measureEpi=text=>{
     const keep=meas.style.cssText;
     meas.style.cssText='position:absolute;visibility:hidden;left:-9999px;top:0;width:'+epiW+'px;font-size:'+(fs*1.3)+'px;line-height:2.3;font-family:'+e.readFont+';font-weight:'+(e.bold?'700':'400')+';text-align:center';
@@ -4600,6 +4620,7 @@ function paginate(){
   if(cur.cover||cur.coverColor)front.push({special:'cover',chapter:-1,items:[]});
   pages=[...front,...pages];
   if(cur.backCover||cur.description)pages.push({special:'back',chapter:-1,items:[]});
+  pages=pages.filter(pg=>pg.special||(pg.items&&pg.items.some(it=>String(it.text||'').trim())));
   migrateFront(cur.id,front.length);
 }
 function migrateFront(id,count){
@@ -4655,7 +4676,7 @@ function isEpigraph(ch,ci){
   const total=paras.join(' ').length;
   return paras.length>0&&paras.length<=6&&total<=220&&!/^\d/.test(t);
 }
-const FRAME_HTML='<div class="pageFrame"></div>';
+const FRAME_HTML='';
 function pageHTML(idx){
   const pg=pages[idx];if(!pg||cur.type==='pdf')return'';
   return pageHTMLInner(idx)+FRAME_HTML;
@@ -4708,7 +4729,7 @@ function showPage(){
   $('curlShade').style.opacity='0';$('curlShade').style.clipPath='none';
   $('curlFlap').style.opacity='0';$('curlFlap').style.clipPath='none';
   const cb=$('curlBack');if(cb)cb.style.transform='';
-  const under=$('underPage');under.innerHTML='';under.style.padding='';under.style.background='';
+  const under=$('underPage');under.innerHTML='';$('curlGhost').innerHTML='';under.style.padding='';under.style.background='';
   if(cur.type==='pdf'){
     $('pageText').innerHTML='';const img=$('pdfImg');img.style.display='block';$('pdfFrame').style.display='block';
     img.src=pdfPageSrc(pg.pdf);
@@ -4755,11 +4776,11 @@ $('tocBtn').onclick=()=>{
   if(cur.type==='pdf')return openModal('<h3>الفهرس</h3><p>ملفات PDF تُعرض صفحات مصوّرة، ولا فهرس نصي لها. استخدم الانتقال لصفحة بالضغط على رقم الصفحة أسفل الشاشة.</p>');
   const curCh=pages[pageIdx]?pages[pageIdx].chapter:-1;
   const hide=!!state.settings.hideSpoilers;
-  openModal('<h3>☰ الفهرس</h3>'+(hide?'<p class="muted small">🛡️ منع الحرق شغال: عناوين الفصول اللاحقة مخفية.</p>':'')
+  openModal('<h3>☰ الفهرس</h3>'+(hide?'<p class="muted small">🛡️ منع الحرق شغال: عناوين الفصول اللاحقة مخفية.</p>':'')+'<div class="tocList">'
     +cur.chapters.map((c,i)=>{
       const masked=hide&&i>curCh;
-      return `<div class="listItem" data-ch="${i}">${masked?'🔒 فصل لاحق':esc(c.title)} <small>• صفحة ${chapterStartPage(i)+1}</small></div>`;
-    }).join(''));
+      return `<div class="listItem ${i===curCh?'on':''}" data-ch="${i}">${masked?'🔒 فصل لاحق':esc(c.title)} <small>• صفحة ${chapterStartPage(i)+1}</small></div>`;
+    }).join('')+'</div>');
   document.querySelectorAll('[data-ch]').forEach(el=>el.onclick=()=>{
     const i=+el.dataset.ch;
     if(hide&&i>curCh&&!confirm('هذا فصل لاحق لم تصل إليه بعد. الانتقال إليه قد يحرق عليك الأحداث. متابعة؟'))return;
@@ -4926,13 +4947,7 @@ function setUnder(dir){
   }
   under.style.padding='';under.style.background='';
   under.innerHTML=pageHTML(n);styleLayer(under,n);
-  /* back of the turning sheet: faint show-through of the CURRENT page,
-     reflected across the fold in renderCurl (like print through paper) */
-  const g=$('curlGhost'),e=eff();
-  g.innerHTML=pageHTML(pageIdx);
-  g.style.fontSize=e.fontSize+'px';g.style.fontFamily=e.readFont;
-  const gIns=pageInsets(e);g.style.padding=gIns.top+'px '+gIns.side+'px '+gIns.bottom+'px';
-  g.querySelectorAll('p').forEach(x=>{x.style.lineHeight=e.lineHeight});
+  $('curlGhost').innerHTML='';
 }
 /* Stable slide flip: no clip-path curl, no blank/stuck pages.
    Dragging moves the current sheet sideways and reveals the next page
@@ -5117,17 +5132,7 @@ stage.addEventListener('pointerup',e=>endPointer(e,false));
 stage.addEventListener('pointercancel',e=>endPointer(e,true));
 /* draggable floating lock + tools (position saved); tap still works */
 let dragMoved=false;
-function placeFloaters(){
-  const pos=state.settings.floatPosV2||{},st=stage.getBoundingClientRect();
-  const set=(el,def)=>{
-    const q=pos[el.id]||def;
-    el.style.left=Math.max(4,Math.min(st.width-el.offsetWidth-4,q.x))+'px';
-    el.style.top=Math.max(6,Math.min(st.height-el.offsetHeight-6,q.y))+'px';
-    el.style.right='auto';el.style.bottom='auto';
-  };
-  set($('lockBtn'),{x:8,y:8});
-  set($('toolsBtn'),{x:12,y:Math.max(120,st.height-62)});
-}
+function placeFloaters(){/* 1.7: lock/tools live in the top bar, never over the page */}
 function makeDraggable(el){
   let sx,sy,ox,oy,moved=false,pid=null;
   el.addEventListener('pointerdown',e=>{pid=e.pointerId;sx=e.clientX;sy=e.clientY;ox=el.offsetLeft;oy=el.offsetTop;moved=false;e.stopPropagation()});
@@ -5152,7 +5157,7 @@ function makeDraggable(el){
   el.addEventListener('pointerup',end);
   el.addEventListener('pointercancel',end);
 }
-makeDraggable($('lockBtn'));makeDraggable($('toolsBtn'));
+/* 1.7: no draggable floaters over the text */
 $('lockBtn').onclick=()=>{
   if(dragMoved)return;
   locked=!locked;$('lockBtn').textContent=locked?'🔒':'🔓';
@@ -6883,7 +6888,7 @@ function openUpdateSettings(){
   <p>التحديثات تأتي فقط من مصدر NOVIRA الرسمي (مقفل لحمايتك، ما بينغيّر من هنا). الفحص تلقائي عند الفتح، وتقدر تفحص الآن يدوياً. إذا تعذّر التحديث أو ألغيت التثبيت، ما بينحبس التطبيق — بيظهر زر «دخول التطبيق الآن» وتحدّث لاحقاً.</p>
   <div class="row" style="margin-top:12px"><button class="gold grow" id="updSave">فحص التحديثات الآن</button>
   <button class="grow" id="updResetUi">إرجاع الواجهة الأصلية</button></div>
-  <p class="muted small">الإصدار الحالي: 1.6 • مزامنة التقدم شي، وتحديث التطبيق شي تاني.</p>`);
+  <p class="muted small">الإصدار الحالي: 1.7 • مزامنة التقدم شي، وتحديث التطبيق شي تاني.</p>`);
   $('updSave').onclick=()=>{closeModal();checkUpdates(true)};
   $('updResetUi').onclick=()=>{if(window.Android&&Android.resetUi)Android.resetUi();state.settings.uiVersion=0;saveState();closeModal();toast('رجعت الواجهة الأصلية، أعد فتح التطبيق')};
 }
@@ -7366,7 +7371,7 @@ function renderControl(){
 
   <h2 class="sec">🧩 الإضافات</h2>
   <button class="menuItem" id="ccPlugins"><span class="mi">🧩</span>إدارة الإضافات<span class="muted small grow" style="text-align:left">${plugins.filter(p=>p.enabled).length} مفعّلة من ${plugins.length}</span></button>
-  <p class="muted small" style="text-align:center;margin-top:20px">NOVIRA 1.6 • من تطوير <b style="color:var(--gold2)">Demam</b></p>`;
+  <p class="muted small" style="text-align:center;margin-top:20px">NOVIRA 1.7 • من تطوير <b style="color:var(--gold2)">Demam</b></p>`;
   $('ccBatch').onclick=importBooksBatch;
   $('ccFolders').onclick=openFolders;
   $('ccTrash').onclick=openTrash;
