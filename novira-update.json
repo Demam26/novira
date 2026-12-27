@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/Demam26/novira/releases/download/v47/novira-reader-v47.apk",
-  "apkSha256": "9297c5714a31d369ddda30076ae972fe77802823acddabd7d4ba619154420697",
+  "apkUrl": "https://github.com/Demam26/novira/releases/download/v48/novira-reader-v48.apk",
+  "apkSha256": "ba11ae05a400268ca6da96edd495c0f70b0d464a642389b78ea556b65ce6679c",
   "notes": "إصلاحات أمان شاملة، واجهة أوضح وبطاقة مدينة الأربع دقائق بالرئيسية، كتب مجانية جديدة بأنواع أكثر، استيراد بكل الصيغ، وقناة تيليغرام رسمية للتحميل بلا VPN",
-  "versionCode": 47,
-  "versionName": "5.6",
-  "signature": "MEQCIDSzuPhb54cesVvSNZ4GxJVDsK9Kxteb3sGpAWF74rHgAiAzFJK2nf0VHKS593sC2x8zZd7Kzbp40zcMY+6oC85kcw=="
+  "versionCode": 48,
+  "versionName": "5.7",
+  "signature": "MEYCIQD3cqpc/oDAcugSgwRsHwak2nhvsb4lEXH16fnqTDUAIwIhAI47kRjjCGzyuxE0xJmIKmNrHApkFzaKbSmwxZKpL271"
 }
