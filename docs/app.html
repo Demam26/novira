@@ -567,7 +567,7 @@ function download(name,blob){
 }
 window.Android={
   isWeb:true,
-  getVersionCode:function(){return 47},
+  getVersionCode:function(){return 48},
   pickBook:function(){pick('',false,function(fs){
     if(!fs.length)return; var f=fs[0],path='web/'+Date.now()+'-'+f.name; picked.set(path,f);
     if(window.onPickedFile)window.onPickedFile(JSON.stringify({name:f.name,path:path,size:f.size}));});},
@@ -1250,7 +1250,7 @@ function renderAccount(){
         <button class="menuItem" id="accInstagram" style="margin-top:12px"><span class="mi">📷</span><span class="grow" style="text-align:right">لأي مشكلة رجاءً التواصل هنا — حساب المطوّر<br><b dir="ltr" style="color:var(--gold,#d4af37)">@demamaljoud</b></span><span class="muted small">إنستغرام ↗</span></button>
       </div>
     </details>
-    <p class="muted small" style="text-align:center;margin-top:18px">NOVIRA • اقرأ • تخيّل • أبدع<br><b style="color:var(--gold,#d4af37);font-size:16px">من تطوير Demam</b><br>الإصدار 5.6 (v47)</p>`;
+    <p class="muted small" style="text-align:center;margin-top:18px">NOVIRA • اقرأ • تخيّل • أبدع<br><b style="color:var(--gold,#d4af37);font-size:16px">من تطوير Demam</b><br>الإصدار 5.7 (v48)</p>`;
   const st=statsSummary();
   $('statsBox').innerHTML=`
     <div class="row">
@@ -6432,7 +6432,7 @@ function openUpdateSettings(){
   <p>التحديثات تأتي فقط من مصدر NOVIRA الرسمي (مقفل لحمايتك، ما بينغيّر من هنا). الفحص تلقائي عند الفتح، وتقدر تفحص الآن يدوياً. إذا تعذّر التحديث أو ألغيت التثبيت، ما بينحبس التطبيق — بيظهر زر «دخول التطبيق الآن» وتحدّث لاحقاً.</p>
   <div class="row" style="margin-top:12px"><button class="gold grow" id="updSave">فحص التحديثات الآن</button>
   <button class="grow" id="updResetUi">إرجاع الواجهة الأصلية</button></div>
-  <p class="muted small">الإصدار الحالي: 5.6 (رمز ${appVersionCode()||47}) • مزامنة التقدم شي، وتحديث التطبيق شي تاني.</p>`);
+  <p class="muted small">الإصدار الحالي: 5.7 (رمز ${appVersionCode()||48}) • مزامنة التقدم شي، وتحديث التطبيق شي تاني.</p>`);
   $('updSave').onclick=()=>{closeModal();checkUpdates(true)};
   $('updResetUi').onclick=()=>{if(window.Android&&Android.resetUi)Android.resetUi();state.settings.uiVersion=0;saveState();closeModal();toast('رجعت الواجهة الأصلية، أعد فتح التطبيق')};
 }
@@ -6910,7 +6910,7 @@ function renderControl(){
 
   <h2 class="sec">🧩 الإضافات</h2>
   <button class="menuItem" id="ccPlugins"><span class="mi">🧩</span>إدارة الإضافات<span class="muted small grow" style="text-align:left">${plugins.filter(p=>p.enabled).length} مفعّلة من ${plugins.length}</span></button>
-  <p class="muted small" style="text-align:center;margin-top:20px">NOVIRA 5.6 (v47) • من تطوير <b style="color:var(--gold2)">Demam</b></p>`;
+  <p class="muted small" style="text-align:center;margin-top:20px">NOVIRA 5.7 (v48) • من تطوير <b style="color:var(--gold2)">Demam</b></p>`;
   $('ccBatch').onclick=importBooksBatch;
   $('ccFolders').onclick=openFolders;
   $('ccTrash').onclick=openTrash;
