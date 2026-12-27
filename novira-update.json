@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v60\/novira-reader-v60.apk",
-  "apkSha256": "cd416b221c6695eaa4eab77287f7cd5c38ac1de3dd3d6c4ce813ca0b84bb63b7",
-  "notes": "إصدار 2.1: القارئ الأول تماماً — فتح فوري بلا شاشة سودا، تقليب ورقة من الزاوية، غلاف أمامي وخلفي كامل، فهرس وأدوات وتكبير",
-  "versionCode": 60,
-  "versionName": "2.1",
-  "signature": "MEUCIEADnQKQI0BapLfZsOVEMtliL016ojqdKYjYZQyOAnkYAiEAlxyNaIEz\/nWhPQ8Hj1V+jXA8UoCLqa1QLarcJiRAOn4="
+  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v61\/novira-reader-v61.apk",
+  "apkSha256": "6e0e5fc5f7633b9fd78527956599f20b56bbcae80151cb1ce580a883112306f2",
+  "notes": "إصدار 2.2: إصلاح الزوم العالق والشاشة السودا وانزياح الرئيسية — الصفحة والرئيسية يرجعان داخل الشاشة عند الفتح وكل تغيير صفحة والرجوع",
+  "versionCode": 61,
+  "versionName": "2.2",
+  "signature": "MEUCIFOOu3N7G7YyOGla\/RosYzAZyOpW3pKDtuPmlZUPG14BAiEArcLJpW+atfIht3ypqs5wUpZ+glq8MtPI4lhaDvgK7TI="
 }
