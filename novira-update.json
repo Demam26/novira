@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v56\/novira-reader-v56.apk",
-  "apkSha256": "b05c79dab8b3ebd634b1ffa65da6ec742e1ce8fab7c5050f1562c140e5b907cb",
-  "notes": "إصدار 1.7: رجوع قارئ الرواية النظيف، تقليب ثابت، فهرس وأدوات واضحة، بلا غلاف تحت النص وبلا صفحات فاضية",
-  "versionCode": 56,
-  "versionName": "1.7",
-  "signature": "MEQCIBVVZ+Xi8xXDL0eh7lFZg1+umSKo4ERyf9PN98VXbnE3AiAo2Eu+jW+7mdG+TsfNzQcZ1xkb6vbWjz3L9KeqkkeMKA=="
+  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v57\/novira-reader-v57.apk",
+  "apkSha256": "e14dbd8971120e8bdfbd898be3ac84663b645b85efb1c253ed3e241f9ef5bc17",
+  "notes": "إصدار 1.8: القارئ الجميل رجع مطوّراً — إطار مزخرف وتقليب ورقة، بلا قص وبلا تعليق وبلا صفحات فاضية، والأدوات والفهرس فوق الصفحة",
+  "versionCode": 57,
+  "versionName": "1.8",
+  "signature": "MEQCIAJvacE7b5fqEPCvUS+W9YoIC541OUWF6NCaoq2C7GxsAiAh1UZhJvM19CCepv94k2545TPBH9U6pS4GyOGke379rA=="
 }
