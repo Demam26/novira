@@ -1,1 +1,8 @@
-{"apkUrl": "https://github.com/Demam26/novira/releases/download/v46/novira-reader-v46.apk", "notes": "شاشة تحديث كاملة عند الفتح: إذا في نسخة أحدث لازم تحدّث لتفتح التطبيق، وإذا فشل الفحص بسبب النت تدخل عادياً", "versionCode": 46, "versionName": "5.5"}
+{
+  "apkUrl": "https://github.com/Demam26/novira/releases/download/v47/novira-reader-v47.apk",
+  "apkSha256": "bf01b39ea5e48cb67dc59de24670dd646c5cd7445da28aa7e958e717b650c478",
+  "notes": "إصلاحات أمان شاملة، واجهة أوضح وبطاقة مدينة الأربع دقائق بالرئيسية، كتب مجانية جديدة بأنواع أكثر، استيراد بكل الصيغ، وقناة تيليغرام رسمية للتحميل بلا VPN",
+  "versionCode": 47,
+  "versionName": "5.6",
+  "signature": "MEQCIFVmpERIjjUEmyy7UZXJXTSTN2U1hNVMvtAwx0PqNItWAiBQFr0vctVw65dXoj4VCWbVVKTCcnxQucFDFDEZhs2D3w=="
+}
