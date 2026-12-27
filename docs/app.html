@@ -1552,7 +1552,7 @@ async function fetchT(url,opts,ms){
 async function sbFetch(path,opts,retry){
   opts=opts||{};
   const tok=state.chat.session&&state.chat.session.access_token;
-  const r=await fetchT(SB_URL+path,{method:opts.method||'GET',headers:Object.assign({'apikey':SB_KEY,'Authorization':'Bearer '+(tok||SB_KEY),'Content-Type':'application/json'},opts.prefer?{'Prefer':opts.prefer}:{}),body:opts.body?JSON.stringify(opts.body):undefined});
+  const r=await fetchT(SB_URL+path,{method:opts.method||'GET',headers:Object.assign({'apikey':SB_KEY,'Authorization':'Bearer '+(tok||SB_KEY),'Content-Type':'application/json'},opts.prefer?{'Prefer':opts.prefer}:{},opts.headers||{}),body:opts.body?JSON.stringify(opts.body):undefined});
   const txt=await r.text();let data=null;try{data=txt?JSON.parse(txt):null}catch(e){}
   if(r.status===401&&!retry&&state.chat.session&&state.chat.session.refresh_token){
     const rr=await fetchT(SB_URL+'/auth/v1/token?grant_type=refresh_token',{method:'POST',headers:{'apikey':SB_KEY,'Content-Type':'application/json'},body:JSON.stringify({refresh_token:state.chat.session.refresh_token})});
@@ -2624,6 +2624,19 @@ function fillPubSections(){
   });
 }
 function mountPublished(){fillPubSections();loadPublished(false)}
+function viewerKey(){
+  try{
+    let k=localStorage.getItem('noviraViewerKey');
+    if(!k||!/^[a-f0-9]{32,64}$/.test(k)){
+      const b=new Uint8Array(16);
+      if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(b);
+      else for(let i=0;i<b.length;i++)b[i]=Math.floor(Math.random()*256);
+      k=[...b].map(x=>x.toString(16).padStart(2,'0')).join('');
+      localStorage.setItem('noviraViewerKey',k);
+    }
+    return k;
+  }catch(e){return 'anon'}
+}
 async function openPublished(id){
   let n=(pubNovels||[]).find(x=>x.id===id);
   openModal('<p class="muted">جارٍ تحميل الرواية…</p>');
@@ -2634,12 +2647,14 @@ async function openPublished(id){
         if(pubNovels){const ix=pubNovels.findIndex(x=>x.id===id);if(ix>=0)pubNovels[ix]=n;else pubNovels.unshift(n)}
       }}catch(e){/* keep cached copy offline */}
     if(!n)throw new Error('الرواية غير موجودة');
-    /* real view increment on the server via rpc inc_views */
+    /* real view increment on the server via rpc inc_views; x-viewer-key is a
+       stable random local id (no personal data) so the server rate limit
+       holds even when the IP changes */
     try{
       let done=false,lastErr=null;
       for(const body of [{novel_id:id},{p_novel_id:id},{id:id},{novel:id}]){
         try{
-          const r=await sbFetch('/rest/v1/rpc/inc_views',{method:'POST',body:body});
+          const r=await sbFetch('/rest/v1/rpc/inc_views',{method:'POST',body:body,headers:{'x-viewer-key':viewerKey()}});
           const v=(typeof r==='number')?r:(Array.isArray(r)&&r[0]?(r[0].views!=null?r[0].views:(typeof r[0]==='number'?r[0]:null)):(r&&r.views!=null?r.views:null));
           n.views=(v!=null&&+v>0)?+v:(n.views||0)+1;
           done=true;break;
