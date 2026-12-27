@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v65\/novira-reader-v65.apk",
-  "apkSha256": "b7d083095ec0041ed0c3c9088ba8ddf5b7ab641caa89a9661e96382ffca3aa64",
-  "notes": "إصدار 2.6: لوحة أدوات أصغر ما بتاخد الشاشة، وكل الأدوات موجودة",
-  "versionCode": 65,
-  "versionName": "2.6",
-  "signature": "MEUCIQD2wffHSO85aYAzblzsYq5cxMi0WWIny3yv0k39z\/A9fAIgcITsKyfy2Poz04qkeA6VHo0U01HA7Glj0rmZW9tJ7Kw="
+  "apkUrl": "https:\/\/github.com\/Demam26\/novira\/releases\/download\/v67\/novira-reader-v67.apk",
+  "apkSha256": "973d76cb6280a1aab92994400ceca52ae8efcbec2acc5bbfbcbfbcc1e3490cad",
+  "notes": "إصدار 2.8: المتجر بالشريط التحتاني، سلاسل مرتّبة، رعب أكثر، 20 بكل تصنيف، أغلفة أحلى مع تقييم وحفظ",
+  "versionCode": 67,
+  "versionName": "2.8",
+  "signature": "MEYCIQC\/9vBBATVFdnno\/fBwBBYAdfo5nQ1sNIyuRJeYBmdZswIhAKJ9pIO3UTCPCMr3\/1cdILxmLxnZs18uJutGbNVWtSpE"
 }
